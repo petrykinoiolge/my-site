@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Репетитор английского | Ярко и эффективно!</title>
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #fff5f7, #e6f7ff);
+      color: #444;
+      line-height: 1.6;
+    }
+
+    /* Фиксированная навигация */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ff6b9d;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 0.5rem 1rem;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #ffe6f0;
+      color: #ff3385;
+    }
+
+    /* Основной контент (немного отступ от навигации) */
+    main {
+      margin-top: 90px;
+      padding: 2rem;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      background: white;
+      padding: 2rem;
+      border-radius: 24px;
+      box-shadow: 0 6px 20px rgba(255, 107, 157, 0.15);
+      border: 2px solid #fff;
+    }
+
+    h1, h2 {
+      color: #ff6b9d;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      text-align: center;
+      background: linear-gradient(90deg, #ff6b9d, #6b9dff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff6b9d, #ff9ec7);
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(255, 107, 157, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(255, 107, 157, 0.5);
+    }
+
+    /* Яркие акценты */
+    .highlight {
+      background: linear-gradient(120deg, #fff3f6, #f0f9ff);
+      padding: 1.5rem;
+      border-left: 4px solid #ff6b9d;
+      border-radius: 0 16px 16px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #888;
+      font-size: 0.9rem;
+    }
+
+    /* Адаптивность */
+    @media (max-width: 600px) {
+      nav {
+        flex-wrap: wrap;
+        gap: 0.8rem;
+        padding: 0.8rem;
+      }
+      main {
+        margin-top: 120px;
+        padding: 1rem;
+      }
+      section {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav>
+    <a href="#about">Обо мне</a>
+    <a href="#courses">Курсы</a>
+    <a href="#results">Результаты</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <!-- Основной контент -->
+  <main>
+    <section id="about">
+      <h1>✨ Английский с удовольствием!</h1>
+      <p>Привет! Я — Ольга, сертифицированный репетитор английского языка с 8-летним опытом. Мои занятия — это не просто уроки, а увлекательное путешествие в мир языка!</p>
+    </section>
+
+    <section id="courses">
+      <h2>📘 Мои курсы</h2>
+      <div class="highlight">
+        <p><strong>Для школьников (8–14 лет)</strong>: интерактивные уроки, игры, весёлые задания и первые шаги в английском.</p>
+        <p><strong>Подготовка к экзаменам</strong>: ОГЭ, ЕГЭ, Cambridge YLE, KET, PET.</p>
+        <p><strong>Разговорный английский</strong>: для подростков и взрослых — свободно, легко, без страха ошибиться!</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2>🎉 Наши результаты</h2>
+      <p>95% моих учеников сдают экзамены на «отлично»!</p>
+      <p>Дети начинают говорить уже с 3–5 занятия!</p>
+      <p>Родители отмечают: «Ребёнок теперь сам просит учить английский!» 😊</p>
+    </section>
+
+    <section id="contact">
+      <h2>📞 Свяжитесь со мной</h2>
+      <p>Готовы начать? Напишите мне в WhatsApp или Telegram!</p>
+      <a href="https://wa.me/вашномер" class="cta-button">Написать в WhatsApp</a>
+      <p style="margin-top: 1rem; font-size: 0.95rem; color: #666;">(или позвоните: +7 XXX XXX-XX-XX)</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Ольга Репетитор. Все права защищены. 🌈
+  </footer>
+
+</body>
+</html>
